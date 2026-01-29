@@ -1,0 +1,221 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+    html,body{
+        height: 100%;
+        width: 200%;
+    }
+h2{
+    text-transform: uppercase;
+}    
+.box{
+    width: 1600px;
+    height: 80px;
+    background-color: rgb(25, 44, 64);
+    text-align: center;
+    color: aliceblue;
+    margin: 0%;
+}
+
+.about{background-color: antiquewhite;
+    text-align: center;
+    margin-top:40px ;
+    margin-bottom: 40px;
+    margin-left:150px ;
+    margin-right:10px ; 
+     width: 1200px;
+     height: 100px;
+}
+
+.education{
+    text-align: center;
+    background-color: lightskyblue;
+    margin-top:40px ;
+    margin-bottom: 40px;
+    margin-left:150px ;
+    margin-right:10px ; 
+     width: 1200px;
+    height: 160px;
+}
+.RGPV{
+    background-color:aliceblue;
+    text-align: center;
+    margin-top:10px ;
+    margin-bottom: 10px;
+    margin-right: 250px;
+    margin-left: 250px;
+    height: 35px;
+    
+
+}
+.Rashtriya{
+     background-color:aliceblue;
+    text-align: center;
+    margin-top:10px ;
+    margin-bottom: 10px;
+    margin-right: 250px;
+    margin-left: 250px;
+    height: 35px;
+
+}
+.skill{
+    background-color: darkkhaki;
+    text-align: center;
+    margin-top:40px ;
+    margin-bottom: 40px;
+    margin-left:150px ;
+    margin-right:10px ; 
+    width: 1200px;
+    height: 250px;
+
+}
+.Front{  
+    background-color:aliceblue;
+    text-align: center;
+    margin-top:10px ;
+    margin-bottom: 10px;
+    margin-right: 250px;
+    margin-left: 250px;
+    height: 35px;
+ 
+
+}
+.java{
+ background-color:aliceblue;
+ text-align: center;
+ margin-top:10px ;
+ margin-bottom: 10px;
+ margin-right: 250px;
+ margin-left: 250px;
+ height: 35px;
+ 
+}
+.next{
+ background-color:aliceblue;
+ text-align: center;
+ margin-top:10px ;
+ margin-bottom: 10px;
+ margin-right: 250px;
+ margin-left: 250px;
+ height: 35px;
+ 
+}
+.u{
+ background-color:aliceblue;
+ text-align: center;
+ margin-top:10px ;
+ margin-bottom: 10px;
+ margin-right: 250px;
+ margin-left: 250px;
+ height: 35px;
+ 
+}
+.project{
+ background-color:rgb(201, 177, 201);
+ text-align: center;
+ margin-top:40px ;
+ margin-bottom: 40px;
+ margin-left:150px ;
+ margin-right:10px ; 
+ width: 1200px;
+ height: 200px;
+
+}
+.portfolio{
+background-color:aliceblue;
+text-align: center;
+text-transform: capitalize;
+font-style: italic;
+margin-top:10px ;
+margin-bottom: 10px;
+margin-right: 250px;
+margin-left: 250px;
+height: 35px;
+ 
+
+}
+.landing {
+background-color:aliceblue;
+text-align: center;
+text-transform: capitalize;
+font-style: italic;
+margin-top:10px ;
+margin-bottom: 10px;
+margin-right: 250px;
+margin-left: 250px;
+height: 35px;
+ 
+}
+.blog{
+background-color:aliceblue;
+text-align: center;
+text-transform: capitalize;
+font-style: italic;
+margin-top:10px ;
+margin-bottom: 10px;
+margin-right: 250px;
+margin-left: 250px;
+height: 35px;
+}
+.contact{
+ background-color: lightgreen;
+ text-align: center;
+ margin-top:40px ;
+ margin-bottom: 40px;
+ margin-left:150px ;
+ margin-right:10px ; 
+ width: 1200px;
+ height: 200px;
+
+
+}
+.mobile{
+background-color:aliceblue;
+text-align: center;
+text-transform: capitalize;
+margin-top:10px ;
+margin-bottom: 10px;
+margin-right: 250px;
+margin-left: 250px;
+height: 35px;
+
+
+}
+.email{
+background-color:aliceblue;
+text-align: center;
+text-transform: capitalize;
+margin-top:10px ;
+margin-bottom: 10px;
+margin-right: 250px;
+margin-left: 250px;
+height: 35px;
+
+
+}
+.instagram{
+background-color:aliceblue;
+text-align: center;
+text-transform: capitalize;
+margin-top:10px ;
+margin-bottom: 10px;
+margin-right: 250px;
+margin-left: 250px;
+height: 35px;
+
+
+}
+.footer{
+  width: 1600px;
+  height: 50px;
+  background-color: rgb(25, 44, 64);
+  text-align: center;
+  color: aliceblue;
+  text-transform: uppercase;
+  
+  
+    
+}
